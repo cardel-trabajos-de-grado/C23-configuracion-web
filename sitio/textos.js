@@ -12,7 +12,7 @@ export const PETICIONES = {
 export const MUTANTES = {
   ORIGINS: ["['*']", "Es el cambio más grave de los ocho de CORS: cualquier sitio puede leer las respuestas. El servidor repite en el permiso el nombre del sitio ajeno."],
   METHODS: ["['*']", "La intención es aceptar cualquier método. En esta versión de Flask-Cors ocurre lo contrario: compara el asterisco como un texto, ningún método coincide y el permiso para DELETE desaparece."],
-  ALLOW_HEADERS: ["['*']", "Los sitios autorizados pueden enviar cualquier encabezado, incluso los que la aplicación no esperaba."],
+  ALLOW_HEADERS: ["['*']", "Los sitios autorizados pueden enviar encabezados que no estaban en la lista. En la medición, el servidor aceptó X-Otro."],
   SUPPORTS_CREDENTIALS: ["True", "El navegador puede enviar las cookies de sesión a los sitios autorizados. Junto con ORIGINS abierto, cualquier sitio podría actuar con la sesión del usuario."],
   MAX_AGE: ["86400", "El navegador puede recordar el permiso un día en lugar de una hora. Si la configuración se corrige, el cambio tarda más en llegar."],
   SEND_WILDCARD: ["True", "Solo no cambia ninguna respuesta. Tiene efecto si ORIGINS también quedó abierto: el servidor responde con un asterisco."],
