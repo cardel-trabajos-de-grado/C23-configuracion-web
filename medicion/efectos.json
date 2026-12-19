@@ -1,0 +1,575 @@
+{
+ "original": {
+  "conocido": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "previa": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_metodo": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "previa_encabezado": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "clave_vacia": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  },
+  "sin_clave": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  }
+ },
+ "ORIGINS": {
+  "conocido": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "ajeno": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://sitio-ajeno.example",
+    "Vary": "Origin"
+   }
+  },
+  "previa": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_metodo": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "previa_encabezado": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_ajeno": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://sitio-ajeno.example",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "clave_vacia": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "*"
+   }
+  },
+  "sin_clave": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "*"
+   }
+  }
+ },
+ "METHODS": {
+  "conocido": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "previa": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "previa_metodo": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "previa_encabezado": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "previa_ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "clave_vacia": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  },
+  "sin_clave": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  }
+ },
+ "ALLOW_HEADERS": {
+  "conocido": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "previa": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_metodo": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "previa_encabezado": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Headers": "X-Otro",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "clave_vacia": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  },
+  "sin_clave": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  }
+ },
+ "SUPPORTS_CREDENTIALS": {
+  "conocido": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Credentials": "true",
+    "Vary": "Origin"
+   }
+  },
+  "ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "previa": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Credentials": "true",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_metodo": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Credentials": "true",
+    "Vary": "Origin"
+   }
+  },
+  "previa_encabezado": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Credentials": "true",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "clave_vacia": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Access-Control-Allow-Credentials": "true",
+    "Vary": "Origin"
+   }
+  },
+  "sin_clave": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Access-Control-Allow-Credentials": "true",
+    "Vary": "Origin"
+   }
+  }
+ },
+ "MAX_AGE": {
+  "conocido": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "previa": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "86400",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_metodo": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "previa_encabezado": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Max-Age": "86400",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "clave_vacia": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  },
+  "sin_clave": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  }
+ },
+ "SEND_WILDCARD": {
+  "conocido": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "previa": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_metodo": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "previa_encabezado": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "clave_vacia": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  },
+  "sin_clave": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  }
+ },
+ "AUTOMATIC_OPTIONS": {
+  "conocido": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "previa": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_metodo": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "previa_encabezado": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "clave_vacia": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  },
+  "sin_clave": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  }
+ },
+ "VARY_HEADER": {
+  "conocido": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com"
+   }
+  },
+  "ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "previa": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT"
+   }
+  },
+  "previa_metodo": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com"
+   }
+  },
+  "previa_encabezado": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT"
+   }
+  },
+  "previa_ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "clave_vacia": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com"
+   }
+  },
+  "sin_clave": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com"
+   }
+  }
+ },
+ "API_KEY": {
+  "conocido": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "previa": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_metodo": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Vary": "Origin"
+   }
+  },
+  "previa_encabezado": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://example.com",
+    "Access-Control-Max-Age": "3600",
+    "Access-Control-Allow-Methods": "DELETE, GET, POST, PUT",
+    "Vary": "Origin"
+   }
+  },
+  "previa_ajeno": {
+   "estado": 200,
+   "cabeceras": {}
+  },
+  "clave_vacia": {
+   "estado": 200,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  },
+  "sin_clave": {
+   "estado": 403,
+   "cabeceras": {
+    "Access-Control-Allow-Origin": "http://another-example.com",
+    "Vary": "Origin"
+   }
+  }
+ }
+}

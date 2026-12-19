@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mutación de la configuración de Flask</title>
+<meta name="description" content="Pruebas de mutación sobre la configuración CORS de una aplicación Flask, en el navegador. Trabajo de grado de Harold Montaño y Juan Steban Veloza, Universidad del Valle.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><div class="ancho">
+  <h1>Mutación de la configuración de Flask</h1>
+  <p class="bajada">¿Sus pruebas notarían que la configuración de seguridad quedó abierta?</p>
+  <p class="credito">Trabajo de grado de <strong>Harold Andrés Montaño Hurtado</strong> y <strong>Juan Steban Veloza Guevara</strong>, Universidad del Valle, sede Tuluá, 2025. Dirigido por Carlos Andrés Delgado Saavedra.</p>
+</div></header>
+<main class="ancho">
+<nav class="fila" aria-label="Secciones"><button type="button" data-vista="probar">Probar las pruebas</button><button type="button" data-vista="efecto">Qué abre cada mutante</button></nav>
+  <section id="probar" aria-labelledby="t1" hidden>
+    <h2 id="t1">Probar las pruebas</h2>
+    <p>Cada mutante es la misma configuración con un valor inseguro. Si alguna prueba falla, el mutante quedó detectado. Si todas pasan, nadie está vigilando ese valor.</p>
+    <div class="dos">
+      <div class="caja"><h3>config.py</h3><pre id="config"></pre></div>
+      <div class="caja"><div class="fila"><h3 id="t-pruebas">test_config.py</h3><label>Ejemplo <select id="juego"></select></label></div>
+        <textarea id="pruebas" rows="19" spellcheck="false" aria-labelledby="t-pruebas"></textarea></div>
+    </div>
+    <div class="fila"><button type="button" id="correr" class="principal" disabled>Cargando Python…</button><label class="fila"><input type="checkbox" id="combinados"> Incluir las 247 combinaciones</label></div>
+    <div id="salida" role="status"></div>
+    <div id="lista"></div>
+  </section>
+  <section id="efecto" aria-labelledby="t2" hidden>
+    <h2 id="t2">Qué abre cada mutante</h2>
+    <p>CORS son los permisos con los que un servidor le dice al navegador qué otros sitios pueden leer sus respuestas. Las respuestas de abajo se midieron con la aplicación de los autores, Flask 2.3.2 y Flask-Cors 3.0.10.</p>
+    <p><label>Mutante <select id="mutante"></select></label></p>
+    <div id="detalle"></div>
+  </section>
+</main>
+<footer><div class="ancho">
+  <p>El programa original genera los archivos de los mutantes. Esta página los genera con las mismas reglas y además corre las pruebas, con Python en el navegador.</p>
+  <p><a href="https://github.com/cardel-trabajos-de-grado/C23-cors_cfg_security">Generador original</a> · <a href="https://github.com/cardel-trabajos-de-grado/C23-Prueba2">Caso de estudio</a> · <a href="https://github.com/cardel-trabajos-de-grado/C23-configuracion-web">Código de esta página</a> · <a href="https://cardel.github.io/proyectos.html">Otros trabajos dirigidos</a></p>
+</div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
